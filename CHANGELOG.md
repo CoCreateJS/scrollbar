@@ -1,3 +1,13 @@
+# [3.0.0](https://github.com/CoCreateJS/scrollbar/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([5793a4d](https://github.com/CoCreateJS/scrollbar/commit/5793a4d2266b7267ebeeb44b061a22e6c27c9f1c))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/scrollbar/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 

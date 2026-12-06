@@ -1,16 +1,17 @@
 {
   "name": "@cocreate/scrollbar",
   "version": "3.0.0",
-  "description": "A declarative custom scrollbar for native scroll containers with configurable axes, track positions, visibility, and automatic DOM lifecycle handling.",
+  "description": "Declarative custom scrollbar for native browser scroll containers, with configurable axes, track placement, visibility, and draggable thumbs.",
   "keywords": [
+    "javascript",
+    "browser",
     "scrollbar",
-    "low-code",
-    "realtime",
-    "realtime-framework",
-    "collaboration",
-    "shared-editing",
-    "html5-framework",
-    "javascript-framework"
+    "scrolling",
+    "dom",
+    "accessibility",
+    "html",
+    "declarative",
+    "cocreatejs"
   ],
   "publishConfig": {
     "access": "public"

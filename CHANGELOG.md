@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/scrollbar/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([94a36f4](https://github.com/CoCreateJS/scrollbar/commit/94a36f4f366d26367388813d578336e8aafef09e))
+
 # [3.0.0](https://github.com/CoCreateJS/scrollbar/compare/v2.0.2...v3.0.0) (2026-12-04)
 
 

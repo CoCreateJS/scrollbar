@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/scrollbar",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "Declarative custom scrollbar for native browser scroll containers, with configurable axes, track placement, visibility, and draggable thumbs.",
   "keywords": [
     "javascript",

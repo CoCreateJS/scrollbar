@@ -30,16 +30,18 @@
 			type="text/css"
 			save="true" />
 		<link rel="manifest" href="/manifest.webmanifest" />
-	</head>
+	<style>
+[intersection-is-visible="true"] { color: dodgerblue; }
+</style>
+</head>
 
 	<body>
 		<!-- Navbar  -->
 		<nav
 			class="width:100% display:flex align-items:center background:transparent padding-top:10px padding-bottom:10px"
 			content_id="content"
-			scroll="sticky-nav,"
-			scroll-up="5"
-			scroll-down="5"
+			scroll-up-target="$document" scroll-up.data-scroll-direction="up"
+			scroll-down-target="$document" scroll-down.data-scroll-direction="down"
 			path="../"
 			src="../components/navbar.html"></nav>
 		<sidenav
@@ -124,9 +126,7 @@
 					<div
 						id="overlay-scroll-install"
 						class="border-bottom:1px_solid_lightgrey"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#overlay-scroll-install-section">
+						intersection intersection-trigger="both">
 						<span
 							class="display:flex align-items:center width:fit-content"
 							hover="display:block!important"
@@ -149,9 +149,7 @@
 					<div
 						id="overlay-scroll-usage"
 						class="margin-top:80px border-bottom:1px_solid_lightgrey"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#overlay-scroll-usage-section">
+						intersection intersection-trigger="both">
 						<span
 							class="display:flex align-items:center width:fit-content"
 							hover="display:block!important"
@@ -230,9 +228,7 @@
 					<div
 						id="overlay-scroll-attributes"
 						class="margin-top:80px border-bottom:1px_solid_lightgrey"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#overlay-scroll-attributes-section">
+						intersection intersection-trigger="both">
 						<span
 							class="display:flex align-items:center width:fit-content"
 							hover="display:block!important"
@@ -331,9 +327,7 @@
 					<div
 						id="overlay-scroll-demo"
 						class="border-bottom:1px_solid_lightgrey"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#overlay-scroll-demo-section">
+						intersection intersection-trigger="both">
 						<span
 							class="display:flex align-items:center width:fit-content"
 							hover="display:block!important"
